@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeMangaNovelas - Tu sitio de anime, manga y novelas ligeras</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-play-circle"></i>
+                        <span>AnimeMangaNovelas</span>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Inicio</a></li>
+                        <li><a href="anime.html">Anime</a></li>
+                        <li><a href="manga.html">Manga</a></li>
+                        <li><a href="novelas.html">Novelas</a></li>
+                        <li><a href="directorio.html">Directorio</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Buscar..." id="searchInput">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Bienvenido a AnimeMangaNovelas</h1>
+                <p>Tu destino número uno para anime, manga y novelas ligeras en español</p>
+                <div class="hero-buttons">
+                    <a href="anime.html" class="btn btn-primary">Ver Anime</a>
+                    <a href="manga.html" class="btn btn-secondary">Leer Manga</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Updates -->
+    <section class="latest-updates">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-fire"></i> Últimas Actualizaciones</h2>
+                <a href="directorio.html" class="view-all">Ver todo <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="content-grid" id="latestContent">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Anime Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-tv"></i> Anime Popular</h2>
+                <a href="anime.html" class="view-all">Ver todo <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="content-grid" id="animeContent">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Manga Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-book"></i> Manga Popular</h2>
+                <a href="manga.html" class="view-all">Ver todo <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="content-grid" id="mangaContent">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Novelas Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-scroll"></i> Novelas Ligeras</h2>
+                <a href="novelas.html" class="view-all">Ver todo <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="content-grid" id="novelasContent">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AnimeMangaNovelas</h3>
+                    <p>Tu sitio web de confianza para disfrutar del mejor contenido de anime, manga y novelas ligeras en español.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="anime.html">Anime</a></li>
+                        <li><a href="manga.html">Manga</a></li>
+                        <li><a href="novelas.html">Novelas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="#">Acción</a></li>
+                        <li><a href="#">Aventura</a></li>
+                        <li><a href="#">Comedia</a></li>
+                        <li><a href="#">Drama</a></li>
+                        <li><a href="#">Fantasía</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">DMCA</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AnimeMangaNovelas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
